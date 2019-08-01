@@ -1,2 +1,4 @@
-Welcome to the jblog wiki!
-*[[安装说明|How-To-Install]]
+# Welcome to the jblog wiki!
+
+* [[安装说明|How-To-Install]]
+* [[待实现功能|TODO]]
