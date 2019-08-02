@@ -33,6 +33,7 @@ nohup java -jar jblog.jar --spring.config.location=/{workspaces}/config/applicat
 /**
 * ### init.sql
 */
+USE jblog;
 CREATE TABLE `jblog_posts` (
   `post_code` int(10) unsigned NOT NULL AUTO_INCREMENT,
   `post_date` datetime NOT NULL,
@@ -40,15 +41,15 @@ CREATE TABLE `jblog_posts` (
   `post_content` text CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
   `post_status` varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
   `post_small_title` varchar(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci DEFAULT NULL,
-  PRIMARY KEY (`code`)
-) ENGINE=InnoDB AUTO_INCREMENT=965 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+  PRIMARY KEY (`post_code`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 CREATE TABLE `jblog_user` (
   `user_code` int(10) unsigned NOT NULL AUTO_INCREMENT,
   `user_name` varchar(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
   `user_pass` varchar(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
   `user_key` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  PRIMARY KEY (`code`)
+  PRIMARY KEY (`user_code`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 /**Init admin**/
