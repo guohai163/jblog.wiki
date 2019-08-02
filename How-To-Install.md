@@ -26,7 +26,9 @@ mysql -u jblog -p jblog < init.sql
 cp target/jblog-[version].jar /{workspaces}/jblog.jar
 nohup java -jar jblog.jar --spring.config.location=/{workspaces}/config/application.yml &
 ```
+4. 登录后台
 
+打开  http://blog.domain/admin/ 初始用户名admin 密码admin
 
 ###  附：初始化脚本
 ``` sql
