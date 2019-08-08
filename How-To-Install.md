@@ -48,14 +48,21 @@ CREATE TABLE `jblog_posts` (
 
 CREATE TABLE `jblog_user` (
   `user_code` int(10) unsigned NOT NULL AUTO_INCREMENT,
-  `user_name` varchar(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `user_pass` varchar(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
-  `user_key` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL,
+  `user_name` varchar(200) CHARACTER SET 'utf8mb4' COLLATE utf8mb4_general_ci NOT NULL,
+  `user_pass` varchar(200) CHARACTER SET 'utf8mb4' COLLATE utf8mb4_general_ci NOT NULL,
+  `user_key` varchar(50) CHARACTER SET 'utf8mb4' COLLATE utf8mb4_general_ci NOT NULL,
   PRIMARY KEY (`user_code`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 /**Init admin**/
 INSERT INTO jblog_user (user_name,user_pass,user_key)VALUES('admin','05dc026de2609e935ed1539aedd24238','MH370');
+
+CREATE TABLE `jblog_hotkey` (
+  `hotkey` VARCHAR(50) CHARACTER SET 'utf8mb4' COLLATE 'utf8mb4_general_ci' NOT NULL,
+  `hotkey_count` INT NOT NULL DEFAULT 0,
+  PRIMARY KEY (`hotkey`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 ```
 
 
