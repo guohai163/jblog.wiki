@@ -63,6 +63,18 @@ CREATE TABLE `jblog_hotkey` (
   PRIMARY KEY (`hotkey`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+CREATE TABLE `jblog_class` (
+  `class_code` INT NOT NULL AUTO_INCREMENT,
+  `class_name` VARCHAR(100) CHARACTER SET 'utf8mb4' COLLATE 'utf8mb4_general_ci' NOT NULL,
+  PRIMARY KEY (`class_code`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+CREATE TABLE `jblog_class_map` (
+  `map_code` INT NOT NULL AUTO_INCREMENT,
+  `class_code` INT NOT NULL,
+  `post_code` INT NOT NULL,
+  PRIMARY KEY (`map_code`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 ```
 
 
